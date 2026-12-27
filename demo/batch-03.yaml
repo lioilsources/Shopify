@@ -1,0 +1,1133 @@
+batch: demo-03
+licence: demo-only
+note: 'Olinova vlastní podoba (výjimka z R14 podle Olina 27. 12. 2026, viz docs/DECISIONS.md R15): jen demo, nikdy na prodej. Lab běh Ol1nLLM 20261209-080638 (repose, faceid, seed 777), 12 komunitních SDXL
+  checkpointů podle docs/LICENCES.md §6. Nic nového se negenerovalo.'
+output: <id>.png + manifest.json [{id, file, model, seed, width, height, steps}]
+items:
+- id: portraits-o001
+  theme: portraits
+  style: Kykladská idolka
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Kykladská idolka'
+  prompt: cycladic marble idol, polished white stone body, folded arms across the abdomen, lyre-shaped head with only a ridge nose, flat geometric planes, plain grey background, portrait of a 40 year old
+    man with very short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking
+    at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: juggernaut-xl-lightning
+- id: portraits-o002
+  theme: portraits
+  style: Mezopotámský reliéf
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Mezopotámský reliéf'
+  prompt: mesopotamian relief style, composite profile views, formal hierarchical proportions, detailed patterned hair, carved stone texture, earthy tones, portrait of a 40 year old man with very short
+    ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: sdxl-base
+- id: portraits-o003
+  theme: portraits
+  style: Minojská freska
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Minojská freska'
+  prompt: minoan fresco style, flowing curved contours, terracotta and marine blue, stylized profile with large eye, spiral and wave motifs, plaster texture, portrait of a 40 year old man with very short
+    ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: juggernaut-xl
+- id: portraits-o004
+  theme: portraits
+  style: Asyrský palácový reliéf
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Asyrský palácový reliéf'
+  prompt: assyrian palace relief style, strong black outlines, low-relief shading, formal profile views, detailed hair and beard patterns, monumental composition, portrait of a 40 year old man with very
+    short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: juggernaut-xl
+- id: portraits-o005
+  theme: portraits
+  style: Červenofigurová váza
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Červenofigurová váza'
+  prompt: attic red-figure pottery, orange terracotta figures reserved on lustrous black glaze, thin relief lines for anatomy and drapery folds, palmette and meander border, portrait of a 40 year old man
+    with very short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the
+    viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: sdxl-base
+- id: portraits-o006
+  theme: portraits
+  style: Skythské zlato
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Skythské zlato'
+  prompt: scythian gold plaque, hammered repousse relief, animal style with coiled panther and stag folded legs, curling antlers into scrolls, solid gold on black, granulated edges, portrait of a 40 year
+    old man with very short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking
+    at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: sdxl-base
+- id: portraits-o007
+  theme: portraits
+  style: Římská mozaika
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Římská mozaika'
+  prompt: masterpiece, best quality, amazing quality, mosaic art, traditional media, tiles, roman clothes, border, brown theme, limited palette, tile floor, 1boy, solo, male focus, mature male, very short
+    hair, orange hair, sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: wai-illustrious
+- id: portraits-o008
+  theme: portraits
+  style: Dunhuang jeskynní malba
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Dunhuang jeskynní malba'
+  prompt: dunhuang cave mural style, flowing celestial ribbons, ochre and lapis pigments, weathered plaster texture, serene stylized figures, flat halo, portrait of a 40 year old man with very short ginger
+    strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: juggernaut-xl-lightning
+- id: portraits-o009
+  theme: portraits
+  style: Byzantská ikona
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Byzantská ikona'
+  prompt: byzantine icon style, flat gold leaf ground, elongated solemn figures, stylized drapery folds, red and deep blue robes, hieratic frontal composition, portrait of a 40 year old man with very short
+    ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: sdxl-base
+- id: portraits-o010
+  theme: portraits
+  style: Tchangská keramika sancai
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Tchangská keramika sancai'
+  prompt: tang dynasty sancai glazed earthenware figurine, amber, cream and copper green lead glazes dripping over each other, molded robe folds, unglazed pale face, crackle sheen, portrait of a 40 year
+    old man with very short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking
+    at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: realvis-xl
+- id: portraits-o011
+  theme: portraits
+  style: Polynéské umění
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Polynéské umění'
+  prompt: masterpiece, high score, great score, absurdres, polynesian, tribal tattoo, tribal pattern, geometric pattern, black outline, thick outlines, wood carving, warm colors, brown theme, stylized,
+    traditional media, 1boy, solo, male focus, mature male, very short hair, orange hair, sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: animagine-xl
+- id: portraits-o012
+  theme: portraits
+  style: Bayeuxská výšivka
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Bayeuxská výšivka'
+  prompt: masterpiece, best quality, amazing quality, embroidery, traditional media, profile, medieval, armor, border, limited palette, 1boy, solo, male focus, mature male, very short hair, orange hair,
+    sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: wai-illustrious
+- id: portraits-o013
+  theme: portraits
+  style: Barmská chrámová malba
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Barmská chrámová malba'
+  prompt: masterpiece, best quality, amazing quality, temple mural, southeast asian, gold, red theme, ornate, flowing lines, glowing, soft lighting, painting \(medium\), traditional media, 1boy, solo, male
+    focus, mature male, very short hair, orange hair, sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: wai-illustrious
+- id: portraits-o014
+  theme: portraits
+  style: Iluminovaný rukopis
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Iluminovaný rukopis'
+  prompt: medieval illuminated manuscript style, gold leaf, ornate vine border, flat jewel colours, stylized figure inside a decorated initial, vellum texture, portrait of a 40 year old man with very short
+    ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: lustify-zenith
+- id: portraits-o015
+  theme: portraits
+  style: Románská freska (Katalánsko)
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Románská freska (Katalánsko)'
+  prompt: masterpiece, high score, great score, absurdres, painting \(medium\), traditional media, thick outlines, facing viewer, medieval, halo, blue theme, flat color, 1boy, solo, male focus, mature male,
+    very short hair, orange hair, sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: animagine-xl
+- id: portraits-o016
+  theme: portraits
+  style: Vitráž
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Vitráž'
+  prompt: gothic stained glass window style, bold black lead lines, luminous saturated colour panels, flat shapes, backlit glow, geometric tracery, portrait of a 40 year old man with very short ginger strawberry
+    blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: realvis-xl
+- id: portraits-o017
+  theme: portraits
+  style: Pattachitra (Urísa)
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Pattachitra (Urísa)'
+  prompt: traditional media, thick outlines, red background, flat color, border, lotus, jewelry, 1boy, solo, male focus, mature male, very short hair, orange hair, sideburns, orange mustache, facial hair,
+    tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: illustrious-xl
+- id: portraits-o018
+  theme: portraits
+  style: Van Eyck — lazurový olej
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Van Eyck — lazurový olej'
+  prompt: masterpiece, best quality, amazing quality, oil painting \(medium\), traditional media, renaissance, realistic, red theme, green theme, dark background, fine art parody, 1boy, solo, male focus,
+    mature male, very short hair, orange hair, sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: wai-illustrious
+- id: portraits-o019
+  theme: portraits
+  style: Aztécký kodex
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Aztécký kodex'
+  prompt: masterpiece, high score, great score, absurdres, codex, mesoamerican, stone relief, black outline, thick outlines, flat color, red theme, turquoise, gold, geometric pattern, sun symbol, feather
+    pattern, traditional media, 1boy, solo, male focus, mature male, very short hair, orange hair, sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: animagine-xl
+- id: portraits-o020
+  theme: portraits
+  style: Incká textilie a zlato
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Incká textilie a zlato'
+  prompt: inca textile and goldwork inspired style, precise geometric patterns, rich gold and deep red tones, formal frontal composition, stylized strong bodies, 1boy, solo, male focus, mature male, very
+    short hair, orange hair, sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: illustrious-xl
+- id: portraits-o021
+  theme: portraits
+  style: Botticelli
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Botticelli'
+  prompt: score_9, score_8_up, score_7_up, score_6_up, tempera \(medium\), traditional media, renaissance, long hair, wavy hair, blonde hair, pale skin, see-through, flowing dress, flower, orange tree,
+    pastel colors, elegant, lineart, soft shading, 1boy, solo, male focus, mature male, very short hair, orange hair, sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body,
+    looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: pony
+- id: portraits-o022
+  theme: portraits
+  style: Da Vinci — sfumato portrét
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Da Vinci — sfumato portrét'
+  prompt: portrait painting by Leonardo da Vinci, sfumato, soft smoky shadows without hard edges, enigmatic half smile, muted olive umber and dark green palette, hazy distant landscape, high renaissance
+    oil on poplar, portrait of a 40 year old man with very short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out
+    playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: lustify-zenith
+- id: portraits-o023
+  theme: portraits
+  style: Dürer — mědiryty
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Dürer — mědiryty'
+  prompt: greyscale, monochrome, traditional media, hatching \(texture\), crosshatching, renaissance, engraving \(medium\), fine art parody, 1boy, solo, male focus, mature male, very short hair, orange
+    hair, sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: noobai-xl
+- id: portraits-o024
+  theme: portraits
+  style: Kanó paraván
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Kanó paraván'
+  prompt: folding screen, gold background, ink wash painting, tree, pine tree, traditional media, ink \(medium\), green theme, 1boy, solo, male focus, mature male, very short hair, orange hair, sideburns,
+    orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: noobai-xl
+- id: portraits-o025
+  theme: portraits
+  style: Dramatické baroko
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Dramatické baroko'
+  prompt: dramatic baroque painting, strong chiaroscuro lighting, deep shadows, rich dark colors, dynamic composition, emotional intensity, detailed fabric folds, portrait of a 40 year old man with very
+    short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: lustify-zenith
+- id: portraits-o026
+  theme: portraits
+  style: Vermeer
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Vermeer'
+  prompt: painting by Johannes Vermeer, soft daylight from a window on the left, pearl earring and turban, ultramarine and lemon yellow, quiet domestic interior, pointillé highlights, calm serene stillness,
+    smooth Dutch golden age oil, portrait of a 40 year old man with very short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking
+    his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: lustify-zenith
+- id: portraits-o027
+  theme: portraits
+  style: Kamasan (Bali)
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Kamasan (Bali)'
+  prompt: kamasan balinese painting on primed cotton cloth, wayang profile figures with curling hands, fine black line, ochre, indigo and brick red, cloud swirl and flame fillers, portrait of a 40 year
+    old man with very short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking
+    at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: juggernaut-xl-lightning
+- id: portraits-o028
+  theme: portraits
+  style: Ensō (zen)
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Ensō (zen)'
+  prompt: zen ink painting on raw white paper, a single black enso circle of one dry brushstroke, vast empty space, splintering bristle marks, one small red seal, portrait of a 40 year old man with very
+    short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: juggernaut-xl
+- id: portraits-o029
+  theme: portraits
+  style: Madhubani (Mithila)
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Madhubani (Mithila)'
+  prompt: madhubani painting on handmade paper, double black outlines hatched inside, every gap filled with fish and leaf patterns, flat turmeric yellow, indigo, vermilion and leaf green, portrait of a
+    40 year old man with very short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders,
+    looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: cyberrealistic-xl
+- id: portraits-o030
+  theme: portraits
+  style: Rokoko
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Rokoko'
+  prompt: rococo oil painting, feathery brushwork, powder pink, pale blue and pistachio, gilded rocaille shell scrolls framing the scene, floating putti, silk ruffles, swing garden, portrait of a 40 year
+    old man with very short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking
+    at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: juggernaut-xl
+- id: portraits-o031
+  theme: portraits
+  style: Korejská minhwa
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Korejská minhwa'
+  prompt: korean minhwa folk painting style, flat cheerful colours, naive charming proportions, decorative peonies and tigers motifs, hanji paper texture, portrait of a 40 year old man with very short ginger
+    strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: juggernaut-xl-lightning
+- id: portraits-o032
+  theme: portraits
+  style: Blake — barevné tisky
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Blake — barevné tisky'
+  prompt: traditional media, watercolor \(medium\), print \(medium\), muscular, yellow theme, blue theme, fine art parody, 1boy, solo, male focus, mature male, very short hair, orange hair, sideburns, orange
+    mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: noobai-xl
+- id: portraits-o033
+  theme: portraits
+  style: Hokusai — manga skici
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Hokusai — manga skici'
+  prompt: ukiyo-e, traditional media, sketch, limited palette, pink theme, grey theme, paper texture, simple background, fine art parody, 1boy, solo, male focus, mature male, very short hair, orange hair,
+    sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: illustrious-xl
+- id: portraits-o034
+  theme: portraits
+  style: Neoklasicismus
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Neoklasicismus'
+  prompt: neoclassical oil painting, invisible polished brushwork, marble-smooth sculpted figure, white chiton, doric columns, shallow frieze-like stage, cool grey wall, clear even light, portrait of a
+    40 year old man with very short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders,
+    looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: juggernaut-xl
+- id: portraits-o035
+  theme: portraits
+  style: Friedrich — mlžná krajina
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Friedrich — mlžná krajina'
+  prompt: german romantic oil painting by Caspar David Friedrich, vast hazy depth, cold grey-blue and violet dusk tones, silhouetted forms against pale sky, still symmetrical composition, thin smooth paint,
+    portrait of a 40 year old man with very short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head
+    and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: lustify-zenith
+- id: portraits-o036
+  theme: portraits
+  style: Hirošige — bokashi
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Hirošige — bokashi'
+  prompt: ukiyo-e woodblock landscape print by Utagawa Hiroshige, bokashi gradient from deep indigo into pale sky, flat colour shapes, thin dark outline, slanting fine line rhythm, soft washi paper grain,
+    portrait of a 40 year old man with very short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head
+    and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: realvis-xl
+- id: portraits-o037
+  theme: portraits
+  style: Kunijoši — hrdinské listy
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Kunijoši — hrdinské listy'
+  prompt: ukiyo-e, traditional media, dynamic pose, muscular, red theme, blue theme, thick lineart, fine art parody, 1boy, solo, male focus, mature male, very short hair, orange hair, sideburns, orange
+    mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: illustrious-xl
+- id: portraits-o038
+  theme: portraits
+  style: Haidská formline
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Haidská formline'
+  prompt: symmetry, traditional media, red theme, limited palette, flat color, thick outlines, abstract, native american, white background, 1boy, solo, male focus, mature male, very short hair, orange hair,
+    sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: illustrious-xl
+- id: portraits-o039
+  theme: portraits
+  style: Romantická bouře
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Romantická bouře'
+  prompt: oil painting \(medium\), traditional media, storm, ocean, waves, shipwreck, dark cloud, fine art parody, painterly, 1boy, solo, male focus, mature male, very short hair, orange hair, sideburns,
+    orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: illustrious-xl
+- id: portraits-o040
+  theme: portraits
+  style: Orientalismus (19. stol.)
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Orientalismus (19. stol.)'
+  prompt: nineteenth century academic oil painting, cool blue iznik tile walls, carved mashrabiya screen light, brass lamp, silk carpet, polished detailed brushwork, warm amber interior, portrait of a 40
+    year old man with very short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders,
+    looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: sdxl-base
+- id: portraits-o041
+  theme: portraits
+  style: Doré — xylografie
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Doré — xylografie'
+  prompt: wood engraving after Gustave Doré, dense parallel hatching, dramatic theatrical light against deep black, sweeping vast depth, black ink on white book paper, portrait of a 40 year old man with
+    very short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: juggernaut-xl-lightning
+- id: portraits-o042
+  theme: portraits
+  style: Manet — černá jako barva
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Manet — černá jako barva'
+  prompt: oil painting \(medium\), traditional media, impressionism, black theme, flat color, pale skin, fine art parody, 1boy, solo, male focus, mature male, very short hair, orange hair, sideburns, orange
+    mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: noobai-xl
+- id: portraits-o043
+  theme: portraits
+  style: Cézanne
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Cézanne'
+  prompt: masterpiece, high score, great score, absurdres, post-impressionism, oil painting \(medium\), traditional media, hatching, patchy, blue theme, green theme, geometric, sculptural, muted colors,
+    still, painterly, 1boy, solo, male focus, mature male, very short hair, orange hair, sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: animagine-xl
+- id: portraits-o044
+  theme: portraits
+  style: Monet — figura v plenéru
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Monet — figura v plenéru'
+  prompt: plein air painting by Claude Monet, figure with parasol in a windswept meadow, dappled sunlight and moving clouds, loose feathery brushstrokes, lavender and green shadows, bright airy sky, form
+    dissolving in light, portrait of a 40 year old man with very short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue
+    out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: cyberrealistic-xl
+- id: portraits-o045
+  theme: portraits
+  style: Renoir — skvrny světla
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Renoir — skvrny světla'
+  prompt: masterpiece, best quality, amazing quality, oil painting \(medium\), traditional media, impressionism, dappled sunlight, soft focus, pink theme, blue theme, fine art parody, 1boy, solo, male focus,
+    mature male, very short hair, orange hair, sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: hassaku-illustrious
+- id: portraits-o046
+  theme: portraits
+  style: Van Gogh — Arles, impasto portrét
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Van Gogh — Arles, impasto portrét'
+  prompt: portrait painting by Vincent van Gogh in Arles, thick impasto brushstrokes, vivid complementary colours, yellow and blue, green shadows on the face, flat patterned background, directional hatched
+    strokes following the form, visible paint ridges, portrait of a 40 year old man with very short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven
+    chin, sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: lustify-zenith
+- id: portraits-o047
+  theme: portraits
+  style: Van Gogh — Saint-Rémy, vířivé tahy
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Van Gogh — Saint-Rémy, vířivé tahy'
+  prompt: oil painting \(medium\), traditional media, impasto, swirl, spiral, night sky, cypress, blue theme, yellow theme, post-impressionism, painterly, dynamic brushstrokes, 1boy, solo, male focus, mature
+    male, very short hair, orange hair, sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: illustrious-xl
+- id: portraits-o048
+  theme: portraits
+  style: Malczewski — polský symbolismus
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Malczewski — polský symbolismus'
+  prompt: masterpiece, best quality, amazing quality, oil painting \(medium\), traditional media, realistic, surreal, blue theme, yellow theme, fine art parody, 1boy, solo, male focus, mature male, very
+    short hair, orange hair, sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: hassaku-illustrious
+- id: portraits-o049
+  theme: portraits
+  style: Arts and Crafts (Morris)
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Arts and Crafts (Morris)'
+  prompt: arts and crafts woodblock wallpaper, flat dense interlaced acanthus and willow leaves, no empty ground, indigo, madder and weld yellow, stylized thrush among strawberries, thick even outline,
+    portrait of a 40 year old man with very short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head
+    and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: juggernaut-xl
+- id: portraits-o050
+  theme: portraits
+  style: Ensor — masky
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Ensor — masky'
+  prompt: expressionist painting by James Ensor, grotesque masklike faces, acid reds, greens and whites, crowded shallow space, scratchy nervous line, crusted raw impasto, portrait of a 40 year old man
+    with very short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the
+    viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: lustify-zenith
+- id: portraits-o051
+  theme: portraits
+  style: Zorn — čtyřbarevná paleta
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Zorn — čtyřbarevná paleta'
+  prompt: masterpiece, best quality, amazing quality, oil painting \(medium\), traditional media, limited palette, impressionism, red theme, brown theme, impasto, fine art parody, 1boy, solo, male focus,
+    mature male, very short hair, orange hair, sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: wai-illustrious
+- id: portraits-o052
+  theme: portraits
+  style: Munch
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Munch'
+  prompt: masterpiece, best quality, amazing quality, expressionism, oil painting \(medium\), traditional media, wavy lines, orange sky, blue theme, fjord, skull-like face, scared, thin paint, painterly,
+    dramatic, 1boy, solo, male focus, mature male, very short hair, orange hair, sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: hassaku-illustrious
+- id: portraits-o053
+  theme: portraits
+  style: Hammershøi — šedé ticho
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Hammershøi — šedé ticho'
+  prompt: masterpiece, best quality, amazing quality, oil painting \(medium\), traditional media, grey theme, monochrome, muted colors, soft focus, sunlight, fine art parody, 1boy, solo, male focus, mature
+    male, very short hair, orange hair, sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: hassaku-illustrious
+- id: portraits-o054
+  theme: portraits
+  style: Toulouse-Lautrec — kabaret na kartonu
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Toulouse-Lautrec — kabaret na kartonu'
+  prompt: masterpiece, high score, great score, absurdres, oil painting \(medium\), traditional media, sketchy, cardboard, streaky, green skin, gaslight, bar, cabaret, post-impressionism, unfinished, brown
+    theme, loose brushwork, 1boy, solo, male focus, mature male, very short hair, orange hair, sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: animagine-xl
+- id: portraits-o055
+  theme: portraits
+  style: Kandinskij — raná pohádková tempera
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Kandinskij — raná pohádková tempera'
+  prompt: early tempera painting by Wassily Kandinsky before abstraction, fairy-tale folk scene, rider in old Russian costume, jewel-like dabs of colour on dark ground, glowing pointillist dots, medieval
+    towers, night blue with gold and crimson, portrait of a 40 year old man with very short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin,
+    sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: cyberrealistic-xl
+- id: portraits-o056
+  theme: portraits
+  style: Rackham — sépiové pohádky
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Rackham — sépiové pohádky'
+  prompt: edwardian book illustration by Arthur Rackham, sinuous sepia pen line, muted transparent watercolour washes, gnarled knotty contours, dusty brown and grey-green, aged paper, portrait of a 40 year
+    old man with very short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking
+    at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: juggernaut-xl
+- id: portraits-o057
+  theme: portraits
+  style: Matisse — výstřižky
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Matisse — výstřižky'
+  prompt: paper cut-out by Henri Matisse, figure as a single flat cobalt blue silhouette cut from gouache-painted paper, simplified curving limbs, white background, scissors-cut edges, leaf and star shapes,
+    jazz-like playfulness, portrait of a 40 year old man with very short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue
+    out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: sdxl-base
+- id: portraits-o058
+  theme: portraits
+  style: Matisse — fauvismus
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Matisse — fauvismus'
+  prompt: fauvism, oil painting \(medium\), traditional media, vivid colors, green skin, red theme, flat color, bold brushstrokes, patterned background, simplified, colorful, painterly, 1boy, solo, male
+    focus, mature male, very short hair, orange hair, sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: illustrious-xl
+- id: portraits-o059
+  theme: portraits
+  style: Beardsley — perokresba
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Beardsley — perokresba'
+  prompt: pen and ink illustration by Aubrey Beardsley, stark black and white, large flat black areas against blank white, single sinuous ink line, peacock and rose ornament, decadent elegant figure, japanese
+    asymmetry, portrait of a 40 year old man with very short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully,
+    head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: realvis-xl
+- id: portraits-o060
+  theme: portraits
+  style: Preisler — secesní symbolismus
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Preisler — secesní symbolismus'
+  prompt: masterpiece, best quality, amazing quality, oil painting \(medium\), traditional media, art nouveau, aqua theme, green theme, muted colors, fine art parody, 1boy, solo, male focus, mature male,
+    very short hair, orange hair, sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: hassaku-illustrious
+- id: portraits-o061
+  theme: portraits
+  style: Bilibin — ruské pohádky
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Bilibin — ruské pohádky'
+  prompt: ink \(medium\), watercolor \(medium\), traditional media, art nouveau, border, ornate border, flat color, thick lineart, fine art parody, 1boy, solo, male focus, mature male, very short hair,
+    orange hair, sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: illustrious-xl
+- id: portraits-o062
+  theme: portraits
+  style: Klee — mřížky barev
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Klee — mřížky barev'
+  prompt: painting by Paul Klee, grid of soft glowing colour squares, childlike thin wandering line, hieroglyphic signs, muted warm watercolour washes, dry chalky textured ground, portrait of a 40 year
+    old man with very short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking
+    at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: cyberrealistic-xl
+- id: portraits-o063
+  theme: portraits
+  style: Marc — barevné prizmy
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Marc — barevné prizmy'
+  prompt: oil painting \(medium\), traditional media, colorful, abstract, blue theme, yellow theme, fine art parody, 1boy, solo, male focus, mature male, very short hair, orange hair, sideburns, orange
+    mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: illustrious-xl
+- id: portraits-o064
+  theme: portraits
+  style: Kubišta — kuboexpresionismus
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Kubišta — kuboexpresionismus'
+  prompt: Czech cubo-expressionist painting by Bohumil Kubista, figure built from sharp crystalline facets, cold blue green and ochre planes, dramatic raking light and deep shadow, tense angular composition,
+    intense staring face, dense heavy oil, portrait of a 40 year old man with very short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin,
+    sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: cyberrealistic-xl
+- id: portraits-o065
+  theme: portraits
+  style: Symbolismus
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Symbolismus'
+  prompt: masterpiece, high score, great score, absurdres, oil painting \(medium\), traditional media, ornate, gold trim, dark background, half-closed eyes, sphinx, fine art parody, blue theme, 1boy, solo,
+    male focus, mature male, very short hair, orange hair, sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: animagine-xl
+- id: portraits-o066
+  theme: portraits
+  style: Art Nouveau
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Art Nouveau'
+  prompt: art nouveau lithograph poster by Alphonse Mucha, woman framed by a circular halo motif, flowing decorative hair, ornamental mosaic border, pale pastel tones with gold, elegant whiplash lines,
+    stylised flowers, flat poster colours, portrait of a 40 year old man with very short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin,
+    sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: cyberrealistic-xl
+- id: portraits-o067
+  theme: portraits
+  style: Nihonga
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Nihonga'
+  prompt: masterpiece, best quality, amazing quality, ink wash painting, painting \(medium\), traditional media, nihonga, pale skin, silk, muted colors, green theme, 1boy, solo, male focus, mature male,
+    very short hair, orange hair, sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: hassaku-illustrious
+- id: portraits-o068
+  theme: portraits
+  style: Grant Wood — regionalismus
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Grant Wood — regionalismus'
+  prompt: masterpiece, best quality, amazing quality, oil painting \(medium\), traditional media, realistic, green theme, muted colors, fine art parody, 1boy, solo, male focus, mature male, very short hair,
+    orange hair, sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: hassaku-illustrious
+- id: portraits-o069
+  theme: portraits
+  style: Vídeňská secese
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Vídeňská secese'
+  prompt: vienna secession style, flat gilded ornament, geometric mosaic patterns, elongated figure, decorative square motifs, gold and muted green, portrait of a 40 year old man with very short ginger
+    strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: sdxl-base
+- id: portraits-o070
+  theme: portraits
+  style: Expresionismus (malba)
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Expresionismus (malba)'
+  prompt: oil painting \(medium\), traditional media, impasto, thick outlines, blue skin, colored skin, yellow background, abstract, 1boy, solo, male focus, mature male, very short hair, orange hair, sideburns,
+    orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: noobai-xl
+- id: portraits-o071
+  theme: portraits
+  style: Expresionistický dřevořez
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Expresionistický dřevořez'
+  prompt: german expressionist woodcut print, harsh carved lines, stark black and white, angular distorted forms, visible gouge marks, raw emotional energy, portrait of a 40 year old man with very short
+    ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: realvis-xl
+- id: portraits-o072
+  theme: portraits
+  style: De Stijl
+  subject: Olin (vlastní podoba)
+  name: 'Olin: De Stijl'
+  prompt: abstract, traditional media, flat color, black border, geometric pattern, grid, square, white background, minimalism, red theme, 1boy, solo, male focus, mature male, very short hair, orange hair,
+    sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: noobai-xl
+- id: portraits-o073
+  theme: portraits
+  style: Art Deco plakát
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Art Deco plakát'
+  prompt: art deco poster style, streamlined geometric forms, strong symmetry, metallic gold and black, flat colour blocks, elegant stylized figure, portrait of a 40 year old man with very short ginger
+    strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: sdxl-base
+- id: portraits-o074
+  theme: portraits
+  style: Ndebele (fasády)
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Ndebele (fasády)'
+  prompt: ndebele house mural, thick black outlines on white limewash, stepped geometric architectural panels, saturated yellow, turquoise, magenta and green, razor-straight painted edges, portrait of a
+    40 year old man with very short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders,
+    looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: cyberrealistic-xl
+- id: portraits-o075
+  theme: portraits
+  style: Inuitský kamenotisk (Kinngait)
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Inuitský kamenotisk (Kinngait)'
+  prompt: inuit stonecut and stencil print on white washi paper, flat silhouette figures with no shading, feathered shapes radiating outward, two or three inks of black, red and blue, wide empty ground,
+    portrait of a 40 year old man with very short ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head
+    and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: realvis-xl
+- id: portraits-o076
+  theme: portraits
+  style: Huichol příze
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Huichol příze'
+  prompt: yarn art, yarn, string art, parallel lines, vibrant colors, high contrast, psychedelic, symbols, flat color, mexican folk art, 1boy, solo, male focus, mature male, very short hair, orange hair,
+    sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: illustrious-xl
+- id: portraits-o077
+  theme: portraits
+  style: Warli
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Warli'
+  prompt: warli painting, white rice paste on dark red-brown mud wall, stick figures made of two joined triangles, circular dance rows, simple dotted border, portrait of a 40 year old man with very short
+    ginger strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: juggernaut-xl
+- id: portraits-o078
+  theme: portraits
+  style: Aboridžinská tečková malba
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Aboridžinská tečková malba'
+  prompt: masterpiece, high score, great score, absurdres, aboriginal art, dot painting, pointillism, dots, earth tones, brown theme, orange theme, symbols, abstract, flat color, traditional media, 1boy,
+    solo, male focus, mature male, very short hair, orange hair, sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: animagine-xl
+- id: portraits-o079
+  theme: portraits
+  style: Propiska
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Propiska'
+  prompt: ballpoint pen drawing on paper, blue ink, dense cross-hatching, built-up tone from fine strokes, glossy ink sheen in darks, portrait of a 40 year old man with very short ginger strawberry blond
+    hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: realvis-xl
+- id: portraits-o080
+  theme: portraits
+  style: Dřevěný razítkový tisk na látku
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Dřevěný razítkový tisk na látku'
+  prompt: hand block print on cotton cloth, repeated carved stamp pattern, uneven pressure and ink density, indigo dye, visible woven fabric, portrait of a 40 year old man with very short ginger strawberry
+    blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: realvis-xl
+- id: portraits-o081
+  theme: portraits
+  style: Blueprint
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Blueprint'
+  prompt: blueprint on cyanotype paper, thin white technical lines, dimension marks, fine grid, deep blue ground, portrait of a 40 year old man with very short ginger strawberry blond hair and big bushy
+    ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: cyberrealistic-xl
+- id: portraits-o082
+  theme: portraits
+  style: Štětec a tuš (ne sumi-e)
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Štětec a tuš (ne sumi-e)'
+  prompt: brush \(medium\), ink \(medium\), traditional media, monochrome, high contrast, brush stroke, greyscale, 1boy, solo, male focus, mature male, very short hair, orange hair, sideburns, orange mustache,
+    facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: noobai-xl
+- id: portraits-o083
+  theme: portraits
+  style: Raku keramika
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Raku keramika'
+  prompt: raku ceramic, crackled white glaze, smoke-blackened carbon lines, iridescent metallic copper flashes, rough fired surface, portrait of a 40 year old man with very short ginger strawberry blond
+    hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: juggernaut-xl
+- id: portraits-o084
+  theme: portraits
+  style: Email cloisonné
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Email cloisonné'
+  prompt: masterpiece, best quality, amazing quality, gold, shiny, thick outlines, flat color, colorful, reflection, glass, 1boy, solo, male focus, mature male, very short hair, orange hair, sideburns,
+    orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: wai-illustrious
+- id: portraits-o085
+  theme: portraits
+  style: Conté / křída na tónovaném papíru
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Conté / křída na tónovaném papíru'
+  prompt: conte crayon drawing on grey toned paper, black and white chalk strokes, red-brown accents, hatched modelling, paper tone as midtone, portrait of a 40 year old man with very short ginger strawberry
+    blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: juggernaut-xl-lightning
+- id: portraits-o086
+  theme: portraits
+  style: Vaječná tempera
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Vaječná tempera'
+  prompt: painting \(medium\), traditional media, hatching \(texture\), crosshatching, muted colors, wood, realistic, 1boy, solo, male focus, mature male, very short hair, orange hair, sideburns, orange
+    mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: noobai-xl
+- id: portraits-o087
+  theme: portraits
+  style: Výšivka
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Výšivka'
+  prompt: hand embroidery on linen, dense satin stitches, visible thread sheen, directional stitching following forms, woven cloth showing, portrait of a 40 year old man with very short ginger strawberry
+    blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: juggernaut-xl-lightning
+- id: portraits-o088
+  theme: portraits
+  style: Enkaustika (vosk)
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Enkaustika (vosk)'
+  prompt: painting \(medium\), traditional media, impasto, scratches, muted colors, wood, abstract, 1boy, solo, male focus, mature male, very short hair, orange hair, sideburns, orange mustache, facial
+    hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: noobai-xl
+- id: portraits-o089
+  theme: portraits
+  style: Fineliner — perokresba
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Fineliner — perokresba'
+  prompt: score_9, score_8_up, score_7_up, score_6_up, millipen \(medium\), ink \(medium\), traditional media, lineart, stippling \(texture\), monochrome, white background, 1boy, solo, male focus, mature
+    male, very short hair, orange hair, sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: pony
+- id: portraits-o090
+  theme: portraits
+  style: Tužka
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Tužka'
+  prompt: graphite pencil drawing on white paper, tonal hatching, smudged soft shadows, silver-grey sheen, fine paper grain, portrait of a 40 year old man with very short ginger strawberry blond hair and
+    big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: juggernaut-xl-lightning
+- id: portraits-o091
+  theme: portraits
+  style: Gyotaku (otisk ryby)
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Gyotaku (otisk ryby)'
+  prompt: masterpiece, best quality, amazing quality, ink \(medium\), traditional media, monochrome, ink wash painting, paper texture, stamp mark, greyscale, 1boy, solo, male focus, mature male, very short
+    hair, orange hair, sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: hassaku-illustrious
+- id: portraits-o092
+  theme: portraits
+  style: Krajka
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Krajka'
+  prompt: masterpiece, best quality, amazing quality, lace, thread, black background, white theme, monochrome, fabric, negative space, 1boy, solo, male focus, mature male, very short hair, orange hair,
+    sideburns, orange mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: wai-illustrious
+- id: portraits-o093
+  theme: portraits
+  style: Linoryt
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Linoryt'
+  prompt: linocut print on paper, thick white gouged grooves, solid black ink areas, chattered carving marks, slightly uneven pressed ink, portrait of a 40 year old man with very short ginger strawberry
+    blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: realvis-xl
+- id: portraits-o094
+  theme: portraits
+  style: Redispero a tuš
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Redispero a tuš'
+  prompt: dip nib pen and india ink on paper, swelling variable line width, dense hatching, ink splatters, hard wet black edges, portrait of a 40 year old man with very short ginger strawberry blond hair
+    and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: sdxl-base
+- id: portraits-o095
+  theme: portraits
+  style: Rez a patina
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Rez a patina'
+  prompt: masterpiece, high score, great score, absurdres, rust, orange theme, aqua theme, scratches, crack, abstract, 1boy, solo, male focus, mature male, very short hair, orange hair, sideburns, orange
+    mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: animagine-xl
+- id: portraits-o096
+  theme: portraits
+  style: Škrabaná technika
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Škrabaná technika'
+  prompt: scratchboard engraving on black clay board, fine white scratched lines, dense directional hatching, stark black ground, engraved sharp surface, portrait of a 40 year old man with very short ginger
+    strawberry blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: juggernaut-xl
+- id: portraits-o097
+  theme: portraits
+  style: Beton
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Beton'
+  prompt: masterpiece, high score, great score, absurdres, concrete, grey theme, monochrome, wall, crack, scratches, 1boy, solo, male focus, mature male, very short hair, orange hair, sideburns, orange
+    mustache, facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: animagine-xl
+- id: portraits-o098
+  theme: portraits
+  style: Vektor — flat design
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Vektor — flat design'
+  prompt: flat vector illustration, clean geometric shapes, solid color fills, no gradients, no outlines, portrait of a 40 year old man with very short ginger strawberry blond hair and big bushy ginger
+    mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: lustify-zenith
+- id: portraits-o099
+  theme: portraits
+  style: Akvarel s perokresbou
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Akvarel s perokresbou'
+  prompt: watercolor and ink line on sketchbook paper, thin loose pen line, light transparent wash overrunning the outlines, white paper left open, portrait of a 40 year old man with very short ginger strawberry
+    blond hair and big bushy ginger mutton chop sideburns joined to his mustache, clean-shaven chin, sticking his tongue out playfully, head and shoulders, looking at the viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: cyberrealistic-xl
+- id: portraits-o100
+  theme: portraits
+  style: Řezba ve dřevě
+  subject: Olin (vlastní podoba)
+  name: 'Olin: Řezba ve dřevě'
+  prompt: masterpiece, best quality, amazing quality, carving, sculpture, wood, brown theme, statue, realistic, 1boy, solo, male focus, mature male, very short hair, orange hair, sideburns, orange mustache,
+    facial hair, tongue out, :p, playful, portrait, upper body, looking at viewer
+  width: 768
+  height: 1344
+  seed: 777
+  model: wai-illustrious

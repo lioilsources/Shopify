@@ -13,6 +13,13 @@ from typing import Any
 ALLOWED_MODELS = ("flux1schnell", "qwenimage", "flux2klein4b", "zimageturbo")
 # Explicitly out even though a prefix might look similar.
 DENIED_MODELS = ("flux2klein9b", "flux1dev", "flux2dev", "kontextdev", "filldev")
+# Community SDXL checkpoints Olin allowed for demo batches only (27. 12. 2026,
+# docs/LICENCES.md §6): never for sale, so they pass the gate only for a demo
+# batch that declares `licence: demo-only`, and only as a non-blocking note.
+DEMO_ONLY_MODELS = (
+    "pony", "juggernautxl", "cyberrealisticxl", "lustify", "illustriousxl", "noobaixl",
+    "waiillustrious", "hassakuillustrious", "animaginexl", "sdxlbase", "realvisxl",
+)
 
 # WD14-style tags that need a human look (third-party rights, text, people).
 REVIEW_TAGS: dict[str, str] = {
@@ -49,6 +56,20 @@ def licence_ok(model: str | None) -> bool:
     return any(a in n for a in ALLOWED_MODELS)
 
 
+def demo_licence_ok(model: str | None) -> bool:
+    if not model:
+        return False
+    n = _norm(model)
+    if any(d in n for d in DENIED_MODELS):
+        return False
+    return any(a in n for a in DEMO_ONLY_MODELS)
+
+
+def _demo_only(item: dict[str, Any]) -> bool:
+    # Only demo batches (source key demo:...) may claim the demo-only licence path.
+    return bool(item.get("demoOnlyLicence")) and str(item.get("sourceKey", "")).startswith("demo:")
+
+
 def reason(code: str, detail: str, blocking: bool) -> dict[str, Any]:
     return {"code": code, "detail": detail, "blocking": blocking}
 
@@ -59,7 +80,9 @@ def evaluate(item: dict[str, Any]) -> list[dict[str, Any]]:
     if item.get("revoked"):
         reasons.append(reason("revoked", "galerie obrázek stáhla (bezpečnost)", True))
     model = (item.get("params") or {}).get("model") or item.get("model")
-    if not licence_ok(model):
+    if not licence_ok(model) and _demo_only(item) and demo_licence_ok(model):
+        reasons.append(reason("licence-demo", f"jen demo, nikdy na prodej: {model}", False))
+    elif not licence_ok(model):
         reasons.append(reason("licence", f"model bez povolené licence: {model or 'neznámý'}", True))
     hits = sorted({label for tag in item.get("tags") or [] if (label := REVIEW_TAGS.get(tag))})
     if hits:

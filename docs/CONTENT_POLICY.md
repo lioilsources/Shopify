@@ -18,7 +18,8 @@ Do katalogu smí obrázek, jen když projde vším níže (brána zveřejnění,
    podpis ani vodoznak. Automat hledá podle tagů a posílá k ručnímu posouzení.
 6. Neobsahuje skutečnou osobu ani podobu skutečné osoby. Obličeje se do
    katalogu negenerují vůbec. Výjimka R14: demo portréty čistě vygenerovaných
-   tváří, jen s příznakem `demo` a nikdy na prodej.
+   tváří, jen s příznakem `demo` a nikdy na prodej. Výjimka R15: Olinova
+   vlastní podoba z jeho rozhodnutí (27. 12. 2026), taky jen demo.
 7. Neobsahuje děti (mimo demo portréty podle R14). Motivy pro děti mají za hrdinu zvíře, stroj, hračku nebo
    robota; lidské postavy jen dospělé a obecné.
 8. Schválil ho vlastník (arch v adminu). Automat třídí, nikdy sám neschvaluje

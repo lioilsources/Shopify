@@ -1,5 +1,5 @@
 from brain.gallery_import import _ratio, attributes_for, name_for
-from brain.gate import evaluate, licence_ok
+from brain.gate import demo_licence_ok, evaluate, licence_ok
 
 
 def test_licence_allowlist():
@@ -22,6 +22,23 @@ def test_evaluate_blocking_and_review():
     assert codes["revoked"]["blocking"] and codes["licence"]["blocking"]
     assert not codes["review"]["blocking"]
     assert "podpis" in codes["review"]["detail"] and "nápis" in codes["review"]["detail"]
+
+
+def test_demo_only_models_pass_only_for_demo_batches():
+    assert demo_licence_ok("juggernaut-xl-lightning") and demo_licence_ok("wai-illustrious")
+    assert not demo_licence_ok("flux1-dev") and not demo_licence_ok(None)
+    demo = {"params": {"model": "pony"}, "sourceKey": "demo:demo-03:x", "demoOnlyLicence": True}
+    assert evaluate(demo) == [{"code": "licence-demo", "detail": "jen demo, nikdy na prodej: pony",
+                               "blocking": False}]
+    # The flag alone (e.g. smuggled into a gallery export) does not open the path.
+    gallery = {"params": {"model": "pony"}, "sourceKey": "gallery:x", "demoOnlyLicence": True}
+    assert evaluate(gallery)[0]["code"] == "licence" and evaluate(gallery)[0]["blocking"]
+    # Without the batch declaration the demo batch stays blocked too.
+    undeclared = {"params": {"model": "pony"}, "sourceKey": "demo:demo-03:x"}
+    assert evaluate(undeclared)[0]["blocking"]
+    # A denied model never passes, declaration or not.
+    denied = {"params": {"model": "flux1-dev"}, "sourceKey": "demo:d:x", "demoOnlyLicence": True}
+    assert evaluate(denied)[0]["blocking"]
 
 
 def test_attributes_keep_model_and_prompt_private():

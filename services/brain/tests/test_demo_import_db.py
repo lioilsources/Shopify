@@ -92,3 +92,20 @@ def test_gallery_import_never_takes_portraits(db, tmp_path):
     item = {"imageId": "g-1", "sha256": "a" * 64, "theme": "portraits", "width": 1024, "height": 1024}
     import_item(db, None, LocalStorage(tmp_path), item, stats)
     assert stats.skipped == 1 and db.scalar(select(Product)) is None
+
+
+def test_demo_only_batch_lists_demo_only_models(db, tmp_path):
+    out = tmp_path / "out"
+    out.mkdir()
+    _png(out / "portraits-01.png", 768, 1344, "orange")
+    (out / "manifest.json").write_text(json.dumps(
+        [{"id": "portraits-01", "file": "portraits-01.png", "model": "juggernaut-xl", "seed": 777}]))
+    spec = {"batch": "demo-p", "licence": "demo-only", "items": [
+        {"id": "portraits-01", "theme": "portraits", "style": "linoryt", "subject": "muž",
+         "name": "Portrét", "prompt": "portrait", "width": 768, "height": 1344, "seed": 777}]}
+    stats = run_demo_import(db, spec, out, LocalStorage(tmp_path / "media"))
+    assert stats["listed"] == 1
+    p = db.scalar(select(Product))
+    assert p.demo and p.status == "listed" and p.price_czk is None
+    assert p.category.slug == "portrety"
+    assert [r["code"] for r in p.gate_reasons] == ["licence-demo"]
