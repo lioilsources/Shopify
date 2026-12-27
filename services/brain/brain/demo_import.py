@@ -1,7 +1,7 @@
 """Import a generated demo batch into the catalogue, flagged `demo`.
 
 Input: the batch spec (demo/batch-01.yaml: id, theme, style, subject, name,
-prompt, size, seed) and the generator output dir with <id>.png and
+prompt, size, seed; optional batch-level `licence: demo-only`) and the generator output dir with <id>.png and
 manifest.json ([{id, file, model, seed, width, height, steps}]).
 
 Each image goes through the same path as a gallery item (original copy,
@@ -67,6 +67,9 @@ def build_items(spec: dict[str, Any], out_dir: Path) -> tuple[list[dict[str, Any
                 "imageId": f"{batch}/{entry['id']}",
                 "sha256": sha,
                 "theme": entry["theme"],
+                # Batch-level `licence: demo-only` (docs/LICENCES.md §6): models
+                # allowed for demo only pass the gate with a non-blocking note.
+                "demoOnlyLicence": spec.get("licence") == "demo-only",
                 "caption": entry["name"],
                 "prompt": entry["prompt"],
                 "style": entry.get("style"),

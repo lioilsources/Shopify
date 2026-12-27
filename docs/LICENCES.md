@@ -141,3 +141,32 @@ Tyto modely nic do obrázku nevkládají. Proto u nich rozhoduje jen provoz.
   - restyl bez identitního adaptéru (např. Qwen-Image-Edit nebo FLUX.2
     klein 4B s referenční fotkou, Apache 2.0). Kvalitu zachování tváře
     je třeba změřit.
+
+## 6. Modely jen pro demo (R15, 27. 12. 2026)
+
+Demo dávka `demo/batch-03.yaml` pochází z lab běhu Ol1nLLM `20261209-080638`.
+Olin povolil všech 12 checkpointů běhu (27. 12. 2026: „vše je vygenerované,
+nic nového“). Platí **jen pro demo položky**, které se nikdy neprodávají
+(příznak `demo`, bez ceny). Brána je pustí jen pro dávku s `licence: demo-only`
+(`brain/gate.py`, `DEMO_ONLY_MODELS`), jinak zůstávají zablokované.
+Licence podle model card na HF k 27. 12. 2026; zrcadla třetích stran jsou
+označená ~, Civitai se neověřovalo.
+
+| model v běhu | soubor | licence | jistota | poznámka |
+|---|---|---|---|---|
+| sdxl-base | sd_xl_base_1.0 | CreativeML OpenRAIL++-M | ✔ | Viz §1. |
+| realvis-xl | RealVisXL_V5.0 | OpenRAIL++ | ✔ | [HF](https://huggingface.co/SG161222/RealVisXL_V5.0) |
+| animagine-xl | animagine-xl-4.0 | OpenRAIL++ | ✔ | [HF](https://huggingface.co/cagliostrolab/animagine-xl-4.0) |
+| juggernaut-xl | Juggernaut-XL v9 RunDiffusionPhoto v2 | CreativeML OpenRAIL-M | ✔ | [HF](https://huggingface.co/RunDiffusion/Juggernaut-XL-v9). RunDiffusion má vlastní podmínky pro generovací služby ?. |
+| juggernaut-xl-lightning | Juggernaut-XL-Lightning 4 steps | CreativeML OpenRAIL-M | ✔ | [HF](https://huggingface.co/RunDiffusion/Juggernaut-XL-Lightning). Totéž. |
+| illustrious-xl | Illustrious-XL v2.0 | CreativeML OpenRAIL-M | ✔ | [HF](https://huggingface.co/OnomaAIResearch/Illustrious-XL-v2.0). Starší v0.1 má FAIPL, viz §1. |
+| noobai-xl | noobai-xl eps 1.1 | Fair AI Public License 1.0-SD | ✔ | [HF](https://huggingface.co/Laxhar/noobai-XL-1.1). Card má další omezení monetizace ?. |
+| wai-illustrious | wai-nsfw-illustrious | FAIPL 1.0-SD | ~ | Jen zrcadlo na HF; originál na Civitai neověřen. |
+| hassaku-illustrious | HassakuXL Illustrious v3.4 | FAIPL 1.0-SD | ~ | Jen zrcadlo na HF; originál na Civitai neověřen. |
+| cyberrealistic-xl | CyberRealisticXL v1.0 | ? (zrcadlo uvádí CC0) | ? | Originál na Civitai neověřen. |
+| pony | Pony Diffusion V6 XL | ? (obvykle FAIPL 1.0-SD s omezením) | ? | Neověřeno. |
+| lustify-zenith | Lustify ZENITH v9 | ? | ? | Neověřeno; model míří na NSFW, výstupy proto prošly zvlášť přísnou kontrolou. |
+
+Běh navíc používá IP-Adapter FaceID Plus v2 a InsightFace (§2: jen výzkum,
+nekomerčně). I to je důvod, proč tyhle obrázky nikdy nejdou do prodeje.
+Pro prodej platí dál jen závěr pro R7 výše.
