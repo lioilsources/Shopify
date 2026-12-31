@@ -21,7 +21,8 @@ end-to-end potřebuje Postgres (dev DB na JODĚ, na Macu Docker neběží).
 ## Mapa
 - `apps/web` — SvelteKit PWA + BFF (chat, galerie, košík, admin ingestu)
 - `services/brain` — FastAPI: chat SSE, RAG, ingest, filter schémata, alembic
-- `infra/` — compose (lokální, NAS); `infra/spark` je zastaralé (mimo broker)
+- `infra/` — compose (lokální `docker-compose.yml`, `nas/`, `joda/`), `init/`
+- `demo/` — demo dávky `batch-01..03.yaml` (importér `python -m brain.demo_import`)
 - `docs/` — rozhodnutí, rešerše fáze 0 (REUSE, GALLERY_API, LICENCES, …)
 - `Prompts/` — plány; práce chodí jako „implementuj podle plánu“
 
